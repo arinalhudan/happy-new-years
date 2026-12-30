@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year 2027 ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <audio id="music" loop>
+    <source src="lagu.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="flowers" id="flowers"></div>
+  <canvas id="fireworks"></canvas>
+
+  <!-- HALAMAN PEMBUKA -->
+  <section id="opening" class="screen active">
+    <div class="welcome-card">
+      <div class="star">✨ 🎆 ✨</div>
+      <h1>HAPPY NEW YEAR</h1>
+      <h2>2027</h2>
+      <p>Ada sesuatu yang spesial untuk seseorang yang spesial...</p>
+      <button onclick="startMusic()">🎵 Nyalakan Musik</button>
+      <button onclick="enterLobby()">Masuk ke Lobby ❤️</button>
+    </div>
+  </section>
+
+  <!-- LOBBY -->
+  <section id="lobby" class="screen">
+    <div class="content">
+      <p class="small">WELCOME TO OUR LITTLE WORLD</p>
+      <h1>HAPPY NEW YEAR<br><span>2027</span></h1>
+      <p>Untuk seseorang yang telah menjadi bagian indah dalam ceritaku.</p>
+      <button onclick="showSection('thanks')">Mulai Perjalanan ❤️</button>
+    </div>
+  </section>
+
+  <!-- UCAPAN TERIMA KASIH -->
+  <section id="thanks" class="screen">
+    <div class="paper">
+      <span class="emoji">💌</span>
+      <h1>Terima Kasih...</h1>
+      <p>
+        Sebelum tahun ini benar-benar menjadi kenangan,
+        aku ingin mengucapkan terima kasih sebanyak-banyaknya
+        untuk kamu.
+      </p>
+      <p>
+        Terima kasih sudah hadir, sudah bertahan,
+        sudah menjadi bagian dari hari-hariku.
+        Terima kasih untuk setiap cerita, tawa,
+        perhatian, dan hal-hal kecil yang mungkin
+        tidak selalu bisa aku ungkapkan.
+      </p>
+      <p>
+        Tahun ini mungkin tidak selalu mudah,
+        tetapi aku bersyukur karena ada kamu
+        di dalam salah satu bagian terindahnya.
+      </p>
+      <button onclick="showSection('letter')">Buka Surat Berikutnya 💗</button>
+    </div>
+  </section>
+
+  <!-- SURAT -->
+  <section id="letter" class="screen">
+    <div class="paper letter">
+      <div class="envelope">💌</div>
+      <h1>Untuk Kamu, Nayla</h1>
+      <p>
+        Haii, seseorang yang selalu punya tempat
+        istimewa dalam ceritaku.
+      </p>
+      <p>
+        Aku tidak tahu bagaimana tahun depan akan berjalan.
+        Mungkin akan ada banyak cerita baru,
+        tantangan baru, dan hal-hal yang belum pernah kita temui.
+      </p>
+      <p>
+        Tapi aku berharap kita tetap bisa saling mendukung,
+        saling memahami, dan terus menciptakan kenangan indah.
+      </p>
+      <p>
+        Semoga tahun yang baru ini membawa banyak kebahagiaan
+        untuk kamu. Jangan lupa bahagia, ya!
+      </p>
+      <button onclick="showSection('memories')">Lihat Kenangan Kita 📸</button>
+    </div>
+  </section>
+
+  <!-- FOTO KENANGAN -->
+  <section id="memories" class="screen">
+    <div class="paper">
+      <h1>Our Little Memories 📸</h1>
+      <p>Dua kenangan kecil yang ingin aku simpan selamanya.</p>
+
+      <div class="photos">
+        <div class="photo-frame">
+          <img src="foto1.jpg" alt="Kenangan pertama">
+          <p>Kenangan pertama ❤️</p>
+        </div>
+
+        <div class="photo-frame">
+          <img src="foto2.jpg" alt="Kenangan kedua">
+          <p>Kenangan kedua ❤️</p>
+        </div>
+      </div>
+
+      <button onclick="showSection('final')">Pesan Terakhir 💖</button>
+    </div>
+  </section>
+
+  <!-- PESAN TERAKHIR -->
+  <section id="final" class="screen">
+    <div class="final-card">
+      <div class="firework-text">🎆 ✨ 🎇</div>
+      <h1>HAPPY NEW YEAR!</h1>
+      <h2>2027 ❤️</h2>
+
+      <p class="final-message">
+        HAPPYYY NEWWW YEARSSSSSS SAYAAANGGGKUU
+        CINTAAAKUUU, SEMOGAAA KMUU MAKINNN CANTIKKK,
+        MAKINNN MUDAHH URUSANN KMUU, PANJANGG UMURRR,
+        DANN BAHAGIAAA SELALU BARENGG AKUUUUUU
+      </p>
+
+      <p class="signature">— Dari seseorang yang selalu mendoakanmu ❤️</p>
+      <button onclick="showSection('lobby')">Ulangi dari Awal ↻</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
